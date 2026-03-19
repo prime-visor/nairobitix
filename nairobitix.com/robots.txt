@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /affiliate/
+Sitemap: https://nairobitix.com/sitemap.xml
